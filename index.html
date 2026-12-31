@@ -69,14 +69,14 @@ window.addEventListener('load', () =>
         div.className = "total";
         div.innerHTML = `<p>${i}</p>`;
         
-        LINES.appendChild(div);
-        
         // Subs
         const div2 = document.createElement("div");
         div2.id = i;
+        div2.hidden = true;
         
         // Traverse every node in the country
-        for (const j of data[i]) {
+        for (const j of data[i])
+        {
             const sdiv = document.createElement("div");
             sdiv.className = "sub";
             
@@ -97,6 +97,14 @@ window.addEventListener('load', () =>
             div2.appendChild(sdiv);
         }
         
+        // Bind
+        div.addEventListener("click", () =>
+        {
+            div2.hidden = !div2.hidden;
+        });
+        
+        // Append
+        LINES.appendChild(div);
         LINES.appendChild(div2);
     }
 });
