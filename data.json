@@ -72,6 +72,33 @@
             "accept": 1,
             "ipv6": false,
             "type": ["Common line"]
+        },{
+            "id": "VIP 1",
+            "to": "Phoenix",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP 2",
+            "to": null,
+            "accept": 1,
+            "ipv6": false,
+            "type": ["No AD at YouTuBe"]
+        },{
+            "id": "VIP 3",
+            "abandoned": true
+        },{
+            "id": "VIP 4",
+            "to": "Atlanta",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 5",
+            "to": "Chicago",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Mainland optimization"]
         }
     ],
     "Hong Kong": [
