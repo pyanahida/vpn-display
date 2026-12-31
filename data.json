@@ -37,6 +37,12 @@
             "ipv6": true,
             "type": ["IPV6", "Common line"]
         },{
+            "id": "Free 7",
+            "to": "San Francisco",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
             "id": "Free 8",
             "to": "Los Angeles",
             "accept": 1,
@@ -231,6 +237,13 @@
         }
     ],
     "Germany": [
+        {
+            "id": "Free 1",
+            "to": "Berlin",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },
         {
             "id": "Free 2",
             "to": "Frankfurt am Main",
