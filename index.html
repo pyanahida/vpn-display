@@ -3,70 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VPN</title>
-<style>
-body {
-    color: #000;
-    background-color: #FFF;
-}
-
-div.total {
-    width: 100%;
-    heigth: 34px;
-    
-    border: none;
-    
-    font-size: 20px;
-    
-    margin-left: 10px;
-}
-
-div.sub {
-    width: 100%;
-    heigth: 34px;
-    
-    border: none;
-    background-color: #EEE;
-    
-    font-size: 16px;
-    
-    margin-left: 10px;
-    padding-left: 50px;
-}
-
-div.sub > p {
-    white-space: pre;
-}
-
-span.info {
-    color: #BBB;
-}
-
-span.ipv6 {
-    color: #E93;
-    
-    border: 1px solid #E93;
-    border-radius: 3px;
-    
-    margin-top: 0px;
-}
-
-footer {
-    font-size: 8px;
-    color: #CCC;
-    font-family: monospace;
-    
-    width: fit-content;
-    margin-inline: auto;
-    
-    margin-up: 10px;
-}
-</style>
+<title>VPN List</title>
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
+<h1>Nodes</h1>
 <div id="lines">
 
 </div>
+<h1>Explanation of Proper Nouns</h1>
+<ul>
+    <li>Locate: Due to a network issue, even when connected to other locations, the IP address remains your local IP address.</li>
+    <li>International optimization: It has been optimized for various regions around the world.</li>
+    <li>Mainland optimization: Optimizations specific to the Mainland of the People's Republic of China (excluding Hong Kong, Macao and Taiwan).</li>
+</ul>
 <footer>The content on this page is fictional | 2026</footer>
 <script type="module">
 import data from './data.json' with { type: 'json' };
@@ -110,21 +60,34 @@ window.addEventListener('load', () =>
             
             // Infos
             const id = j.id;
-            const place = j.to;
-            const accept = j.accept;
+            const abandoned = j.abandoned;
             const flag = FLAGS[i.replace(/ /g, "_")];
-            const ipv6 = j.ipv6 ? `<span class="ipv6">IPV6</span>` : "";
-            const line = j.type.join("/");
-            const vip = (accept === 1)?"":((accept === 2)?"*VIP":"*SVIP")
             
-            sdiv.innerHTML = "<p>" + // Start
-                `${flag===undefined ? "❓" : flag} ` + // Flag
-                `${i}-${id} ` + // Name
-                `${ipv6} ` + // IPV?
-                `${vip}` + // Vip
-                `&#10;` + // Br
-                `<span class="info">${place}/${line}</span>` + // Info
-                `</p>`; // End
+            if (abandoned)
+            {
+                sdiv.innerHTML = "<p>" + // Start
+                    `${flag===undefined ? "❓" : flag} ` + // Flag
+                    `${i}-${id} ` + // Name
+                    `&#10;` + // Br
+                    `<span class="red-info">This node has been deactivated</span>` + // Info
+                    `</p>`; // End
+            } else
+            {
+                const accept = j.accept;
+                const ipv6 = j.ipv6 ? `<span class="ipv6">IPV6</span>` : "";
+                const line = j.type.join("/");
+                const vip = (accept === 1)?"":((accept === 2)?"*VIP":"*SVIP")
+                const place = j.to;
+                
+                sdiv.innerHTML = "<p>" + // Start
+                    `${flag===undefined ? "❓" : flag} ` + // Flag
+                    `${i}-${id} ` + // Name
+                    `${ipv6} ` + // IPV?
+                    `${vip}` + // Vip
+                    `&#10;` + // Br
+                    `<span class="info">${(place===null)?"<span class=\"red-info\">Locate</span>":place}/${line}</span>` + // Info
+                    `</p>`; // End
+            }
             
             div2.appendChild(sdiv);
         }
