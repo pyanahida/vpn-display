@@ -181,5 +181,20 @@
             "ipv6": false,
             "type": ["Common line"]
         }
+    ],
+    "Japan": [
+        {
+            "id": "Free 1",
+            "to": "Tokyo",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 2",
+            "to": "Tokyo",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        }
     ]
 }
