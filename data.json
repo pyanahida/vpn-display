@@ -251,5 +251,20 @@
             "ipv6": false,
             "type": ["Common line"]
         }
+    ],
+    "Canada": [
+        {
+            "id": "Free 1",
+            "to": "Toronto",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 2",
+            "to": "Montreal",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        }
     ]
 }
