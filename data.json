@@ -397,7 +397,7 @@
             "to": "Bei Jing",
             "accept": 1,
             "ipv6": true,
-            "cond": 5,
+            "cond": 2,
             "type": ["Common line"]
         },{
             "id": "Free 3",
@@ -418,7 +418,7 @@
             "to": "Bei Jing",
             "accept": 1,
             "ipv6": false,
-            "cond": 5,
+            "cond": 1,
             "type": ["Common line"]
         },{
             "id": "Free 6",
@@ -462,6 +462,156 @@
             "ipv6": false,
             "cond": 5,
             "type": ["Common line"]
+        },{
+            "id": "VIP 1",
+            "to": "Ji Nan",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 2",
+            "to": "Zheng Zhou",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 3",
+            "to": "Wu Han",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 4",
+            "to": "Cheng Du",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 5",
+            "to": "Gui Lin",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 6",
+            "to": "Gui Yang",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 7",
+            "to": "Wei Fang",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 8",
+            "to": "Wu Hu",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 9",
+            "to": "Tian Jin",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 10",
+            "to": "Da Xing",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 4,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 11",
+            "to": "Ha Er Bin",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 12",
+            "to": "Da Lian",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 13",
+            "to": "Qing Dao",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 14",
+            "abandoned": true
+        },{
+            "id": "VIP 15",
+            "to": "Ning Xia",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 16",
+            "to": "Mi Yun",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 17",
+            "to": "Xia Men",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 18",
+            "to": "Lv Shun",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 19",
+            "to": "Chang Chun",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 20",
+            "to": "Xiang Yang",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 21",
+            "to": "Xi An",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
+        },{
+            "id": "VIP 22",
+            "to": "Beng Bu",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["International optimization"]
         }
     ],
     "Japan": [
