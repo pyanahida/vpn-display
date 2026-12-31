@@ -258,6 +258,78 @@
             "accept": 1,
             "ipv6": false,
             "type": ["Common line"]
+        },{
+            "id": "VIP Append-Alpha",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Residential IP", "Unlock streaming AI"]
+        },{
+            "id": "VIP Append-Delta",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "VIP Append-Zeta",
+            "to": null,
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mobile device optimization", "No AD at YouTube"]
+        },{
+            "id": "VIP Append-Eta",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP Append-Theta",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP Append-Iota",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP Append-Nu",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Residential IP", "Unlock streaming AI"]
+        },{
+            "id": "VIP Append-Pi",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP Append-Rho",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP Append-Sigma",
+            "to": null,
+            "accept": 2,
+            "ipv6": false,
+            "type": ["No AD at YouTuBe"]
+        },{
+            "id": "VIP Append-Tau",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "VIP Append-Phi",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mobile device optimization"]
         }
     ],
     "China": [
