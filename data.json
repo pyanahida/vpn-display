@@ -100,19 +100,19 @@
             "id": "VIP 6",
             "to": "Dallas",
             "accept": 2,
-            "ipv6": true,
+            "ipv6": false,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 7",
             "to": "New Jersey",
             "accept": 2,
-            "ipv6": true,
+            "ipv6": false,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 8",
             "to": "Miami",
             "accept": 2,
-            "ipv6": true,
+            "ipv6": false,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 9",
@@ -130,8 +130,47 @@
             "id": "VIP 12",
             "to": "Silicon Valley",
             "accept": 2,
-            "ipv6": true,
+            "ipv6": false,
             "type": ["Direct connection"]
+        },{
+            "id": "VIP 13",
+            "abandoned": true
+        },{
+            "id": "VIP 14",
+            "to": "San Jose",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mainland Optimization"]
+        },{
+            "id": "VIP 15",
+            "to": "Los Angeles",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "VIP 16",
+            "to": "San Jose",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "VIP 17",
+            "to": "Los Angeles",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "VIP 18",
+            "to": "Los Angeles",
+            "accept": 2,
+            "ipv6": true,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "VIP 19",
+            "to": "Los Angeles",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Direct connection optimization"]
         }
     ],
     "Hong Kong": [
