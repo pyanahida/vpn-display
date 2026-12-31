@@ -86,17 +86,35 @@ window.addEventListener('load', () =>
             } else
             {
                 const accept = j.accept;
-                const ipv6 = j.ipv6 ? `<span class="ipv6">IPv6</span>` : "";
-                const line = j.type.join("/");
                 const vip = (accept === 1)?"":((accept === 2)?"*VIP":"*SVIP")
                 const vip_style = (accept === 1)?"":((accept === 2)?"vip":"svip")
+                
+                const ipv6 = j.ipv6 ? `<span class="ipv6">IPv6</span>` : "";
+                
+                const line = j.type.join("/");
+                
+                const condition = j.cond;
+                const cond_text = () =>
+                {
+                    switch (condition)
+                    {
+                        case 1: return "Always bad"; break;
+                        case 2: return "Often bad"; break;
+                        case 3: return "Sometimes bad"; break;
+                        case 4: return "Rarely bad"; break;
+                        case 5: return "Always good";
+                    }
+                };
+                const cond_style = `cond${condition}`;
+                
                 const place = j.to;
                 
                 sdiv.innerHTML = "<p>" + // Start
                     `${flag===undefined ? "❓" : flag} ` + // Flag
                     `${i}-${id} ` + // Name
                     `<span class="${vip_style}">${vip}</span>   ` + // Vip
-                    `${ipv6}` + // IPV?
+                    `${ipv6} ` + // IPV?
+                    `<span class="${cond_style}">${cond_text()}</span>` + // Cond
                     `&#10;` + // Br
                     `<span class="info">${(place===null)?"<span class=\"red-info\">Locate</span>":place}/${line}</span>` + // Info
                     `</p>`; // End
