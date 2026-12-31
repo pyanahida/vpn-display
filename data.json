@@ -112,5 +112,74 @@
             "ipv6": false,
             "type": ["Common line"]
         }
+    ],
+    "China": [
+        {
+            "id": "Free 1",
+            "to": "Bei Jing",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 2",
+            "to": "Bei Jing",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 3",
+            "to": "Shang Hai",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 4",
+            "to": "Guang Zhou",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 5",
+            "to": "Bei Jing",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 6",
+            "to": "Shang Hai",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 7",
+            "to": "Shen Zhen",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 8",
+            "to": "Tian Jin",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 9",
+            "to": "Chong Qing",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 10",
+            "to": "Jiang Su",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 11",
+            "to": "Zhu Hai",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        }
     ]
 }
