@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VPN</title>
+<style>
+body {
+    color: #000;
+    background-color: #FFF;
+}
+
+div.total {
+    width: 100%;
+    heigth: 34px;
+    border: none;
+    font-size: 20px;
+    padding-left: 6px;
+}
+</style>
+</head>
+<body>
+<div id="lines">
+
+</div>
+<script type="module">
+import data from './data.json' with { type: 'json' };
+
+// DOM
+const LINES = document.getElementById("lines");
+
+window.addEventListener('load', () =>
+{
+    let div = [];
+    for (const i of Object.keys(data))
+    {
+        div.push(`<div class="total" id="${i}"><p>${i}</p></div>`);
+    }
+    LINES.innerHTML += div.join("");
+});
+</script>
+</body>
+</html>
