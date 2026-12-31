@@ -83,15 +83,16 @@ window.addEventListener('load', () =>
             } else
             {
                 const accept = j.accept;
-                const ipv6 = j.ipv6 ? `<span class="ipv6">IPV6</span>` : "";
+                const ipv6 = j.ipv6 ? `<span class="ipv6">IPv6</span>` : "";
                 const line = j.type.join("/");
                 const vip = (accept === 1)?"":((accept === 2)?"*VIP":"*SVIP")
+                const vip_style = (accept === 1)?"":((accept === 2)?"vip":"svip")
                 const place = j.to;
                 
                 sdiv.innerHTML = "<p>" + // Start
                     `${flag===undefined ? "❓" : flag} ` + // Flag
                     `${i}-${id} ` + // Name
-                    `${vip} ` + // Vip
+                    `<span class="${vip_style}">${vip}</span> ` + // Vip
                     `${ipv6}` + // IPV?
                     `&#10;` + // Br
                     `<span class="info">${(place===null)?"<span class=\"red-info\">Locate</span>":place}/${line}</span>` + // Info
