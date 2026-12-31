@@ -171,6 +171,12 @@
             "accept": 2,
             "ipv6": false,
             "type": ["Direct connection optimization"]
+        },{
+            "id": "VIP 20",
+            "to": "Los Angeles",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Direct connection optimization"]
         }
     ],
     "Hong Kong": [
