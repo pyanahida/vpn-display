@@ -196,5 +196,47 @@
             "ipv6": false,
             "type": ["Common line"]
         }
+    ],
+    "Singapore": [
+        {
+            "id": "Free 1",
+            "to": "Singapore",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 2",
+            "to": "Singapore",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        }
+    ],
+    "UK": [
+        {
+            "id": "Free 1",
+            "to": "London",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        }
+    ],
+    "France": [
+        {
+            "id": "Free 1",
+            "to": "Paris",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        }
+    ],
+    "Germany": [
+        {
+            "id": "Free 2",
+            "to": "Frankfurt am Main",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        }
     ]
 }
