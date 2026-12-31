@@ -78,7 +78,13 @@ const LINES = document.getElementById("lines");
 const FLAGS = {
     US: "🇺🇸",
     Hong_Kong: "🇭🇰",
-    China: "🇨🇳"
+    China: "🇨🇳",
+    Japan: "🇯🇵",
+    Singapore: "🇸🇬",
+    UK: "🇬🇧",
+    France: "🇫🇷",
+    Germany: "🇩🇪",
+    Canada: "🇨🇦"
 }
 
 window.addEventListener('load', () =>
@@ -112,7 +118,8 @@ window.addEventListener('load', () =>
             const vip = (accept === 1)?"":((accept === 2)?"*VIP":"*SVIP")
             
             sdiv.innerHTML = "<p>" + // Start
-                `${flag} ${i}-${id} ` + // Name
+                `${flag===undefined ? "❓" : flag} ` + // Flag
+                `${i}-${id} ` + // Name
                 `${ipv6} ` + // IPV?
                 `${vip}` + // Vip
                 `&#10;` + // Br
