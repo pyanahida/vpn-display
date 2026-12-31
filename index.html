@@ -13,18 +13,24 @@ body {
 div.total {
     width: 100%;
     heigth: 34px;
+    
     border: none;
+    
     font-size: 20px;
+    
     margin-left: 10px;
 }
 
 div.sub {
     width: 100%;
     heigth: 34px;
+    
     border: none;
-    font-size: 16px;
-    margin-left: 10px;
     background-color: #EEE;
+    
+    font-size: 16px;
+    
+    margin-left: 10px;
     padding-left: 50px;
 }
 
@@ -34,6 +40,15 @@ div.sub > p {
 
 span.info {
     color: #BBB;
+}
+
+span.ipv6 {
+    color: #E93;
+    
+    border: 1px solid #E93;
+    border-radius: 3px;
+    
+    margin-top: 0px;
 }
 
 footer {
@@ -58,6 +73,12 @@ import data from './data.json' with { type: 'json' };
 
 // DOM
 const LINES = document.getElementById("lines");
+
+// Flag
+const FLAGS = {
+    US: "🇺🇸",
+    Hong_Kong: "🇭🇰"
+}
 
 window.addEventListener('load', () =>
 {
@@ -84,11 +105,14 @@ window.addEventListener('load', () =>
             const id = j.id;
             const place = j.to;
             const accept = j.accept;
+            const flag = FLAGS[i.replace(/ /g, "_")];
+            const ipv6 = j.ipv6 ? `<span class="ipv6">IPV6</span>` : "";
             const line = j.type.join("/");
             const vip = (accept === 1)?"":((accept === 2)?"*VIP":"*SVIP")
             
             sdiv.innerHTML = "<p>" + // Start
-                `${i}-${id} ` + // Name
+                `${flag} ${i}-${id} ` + // Name
+                `${ipv6} ` + // IPV?
                 `${vip}` + // Vip
                 `&#10;` + // Br
                 `<span class="info">${place}/${line}</span>` + // Info
