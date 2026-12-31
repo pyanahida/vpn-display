@@ -5,7 +5,67 @@
             "to": "Los Angeles",
             "accept": 1,
             "ipv6": false,
-            "type": "Common line"
+            "type": ["Common line"]
+        },{
+            "id": "Free 2",
+            "to": "Los Angeles",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 3",
+            "to": "Oregon",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 4",
+            "to": "Oregon",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 5",
+            "to": "Oregon",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 6",
+            "to": "Los Angeles",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["IPV6", "Common line"]
+        },{
+            "id": "Free 8",
+            "to": "Los Angeles",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 9",
+            "to": "Los Angeles",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 10",
+            "to": "Los Angeles",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 11",
+            "to": "Oregon",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 12",
+            "to": "Los Angeles",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
         }
     ]
 }
