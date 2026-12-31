@@ -5,36 +5,42 @@
             "to": "Los Angeles",
             "accept": 1,
             "ipv6": false,
+            "cond": 4,
             "type": ["Common line"]
         },{
             "id": "Free 2",
             "to": "Los Angeles",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 3",
             "to": "Oregon",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 4",
             "to": "Oregon",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 5",
             "to": "Oregon",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 6",
             "to": "Los Angeles",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["IPV6", "Common line"]
         },{
             "id": "Free 7",
@@ -44,42 +50,49 @@
             "to": "Los Angeles",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 9",
             "to": "Los Angeles",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 10",
             "to": "Los Angeles",
             "accept": 1,
             "ipv6": false,
+            "cond": 2,
             "type": ["Common line"]
         },{
             "id": "Free 11",
             "to": "Oregon",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 12",
             "to": "Los Angeles",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "VIP 1",
             "to": "Phoenix",
             "accept": 2,
             "ipv6": true,
+            "cond": 5,
             "type": ["Mobile device optimization"]
         },{
             "id": "VIP 2",
             "to": null,
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["No AD at YouTuBe"]
         },{
             "id": "VIP 3",
@@ -89,30 +102,35 @@
             "to": "Atlanta",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["International optimization"]
         },{
             "id": "VIP 5",
             "to": "Chicago",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 6",
             "to": "Dallas",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 7",
             "to": "New Jersey",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 8",
             "to": "Miami",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 9",
@@ -125,12 +143,14 @@
             "to": "Phoenix",
             "accept": 2,
             "ipv6": true,
+            "cond": 5,
             "type": ["Mobile device optimization"]
         },{
             "id": "VIP 12",
             "to": "Silicon Valley",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Direct connection"]
         },{
             "id": "VIP 13",
@@ -140,78 +160,91 @@
             "to": "San Jose",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 15",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 16",
             "to": "San Jose",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 17",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 18",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": true,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP 19",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Direct connection optimization"]
         },{
             "id": "VIP 20",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Direct connection optimization"]
         },{
             "id": "VIP Append-Beta",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP Append-Gamma",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP Append-Delta",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP Append-Epsilon",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP Append-Nu",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP Append-Xi",
             "to": "Los Angeles",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         }
     ],
@@ -221,114 +254,133 @@
             "to": "Hong Kong",
             "accept": 1,
             "ipv6": true,
+            "cond": 3,
             "type": ["Common line"]
         },{
             "id": "Free 2",
             "to": "Hong Kong",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 3",
             "to": "Hong Kong",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 4",
             "to": "Hong Kong",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 5",
             "to": "Hong Kong",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 6",
             "to": "Hong Kong",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 7",
             "to": "Hong Kong",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "VIP Append-Alpha",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Residential IP", "Unlock streaming AI"]
         },{
             "id": "VIP Append-Delta",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP Append-Zeta",
             "to": null,
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mobile device optimization", "No AD at YouTube"]
         },{
             "id": "VIP Append-Eta",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mobile device optimization"]
         },{
             "id": "VIP Append-Theta",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mobile device optimization"]
         },{
             "id": "VIP Append-Iota",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mobile device optimization"]
         },{
             "id": "VIP Append-Nu",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Residential IP", "Unlock streaming AI"]
         },{
             "id": "VIP Append-Pi",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mobile device optimization"]
         },{
             "id": "VIP Append-Rho",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mobile device optimization"]
         },{
             "id": "VIP Append-Sigma",
             "to": null,
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["No AD at YouTuBe"]
         },{
             "id": "VIP Append-Tau",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mainland optimization"]
         },{
             "id": "VIP Append-Phi",
             "to": "Hong Kong",
             "accept": 2,
             "ipv6": false,
+            "cond": 5,
             "type": ["Mobile device optimization"]
         }
     ],
@@ -338,66 +390,77 @@
             "to": "Bei Jing",
             "accept": 1,
             "ipv6": false,
+            "cond": 1,
             "type": ["Common line"]
         },{
             "id": "Free 2",
             "to": "Bei Jing",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 3",
             "to": "Shang Hai",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 4",
             "to": "Guang Zhou",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 5",
             "to": "Bei Jing",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 6",
             "to": "Shang Hai",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 7",
             "to": "Shen Zhen",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 8",
             "to": "Tian Jin",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 9",
             "to": "Chong Qing",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 10",
             "to": "Jiang Su",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 11",
             "to": "Zhu Hai",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         }
     ],
@@ -407,12 +470,14 @@
             "to": "Tokyo",
             "accept": 1,
             "ipv6": false,
+            "cond": 1,
             "type": ["Common line"]
         },{
             "id": "Free 2",
             "to": "Tokyo",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         }
     ],
@@ -422,12 +487,14 @@
             "to": "Singapore",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 2",
             "to": "Singapore",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         }
     ],
@@ -437,6 +504,7 @@
             "to": "London",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         }
     ],
@@ -446,6 +514,7 @@
             "to": "Paris",
             "accept": 1,
             "ipv6": true,
+            "cond": 5,
             "type": ["Common line"]
         }
     ],
@@ -459,6 +528,7 @@
             "to": "Frankfurt am Main",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         }
     ],
@@ -468,12 +538,14 @@
             "to": "Toronto",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         },{
             "id": "Free 2",
             "to": "Montreal",
             "accept": 1,
             "ipv6": false,
+            "cond": 5,
             "type": ["Common line"]
         }
     ]
