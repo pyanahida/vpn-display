@@ -35,6 +35,13 @@ span.info {
     color: #BBB;
 }
 
+span.vip {
+    /*color: #FE2;*/
+    color: #EA1;
+    font-style: italic;
+    /*-webkit-text-stroke: 1px #000;*/
+}
+
 span.red-info {
     color: #E66;
 }
