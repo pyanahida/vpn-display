@@ -1,0 +1,11 @@
+{
+    "US":[
+        {
+            "id": "Free 1",
+            "to": "Los Angeles",
+            "accept": 1,
+            "ipv6": false,
+            "type": "Common line"
+        }
+    ]
+}
