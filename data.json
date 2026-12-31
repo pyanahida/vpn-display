@@ -67,5 +67,50 @@
             "ipv6": false,
             "type": ["Common line"]
         }
+    ],
+    "Hong Kong": [
+        {
+            "id": "Free 1",
+            "to": "Hong Kong",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 2",
+            "to": "Hong Kong",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 3",
+            "to": "Hong Kong",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 4",
+            "to": "Hong Kong",
+            "accept": 1,
+            "ipv6": true,
+            "type": ["Common line"]
+        },{
+            "id": "Free 5",
+            "to": "Hong Kong",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 6",
+            "to": "Hong Kong",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        },{
+            "id": "Free 7",
+            "to": "Hong Kong",
+            "accept": 1,
+            "ipv6": false,
+            "type": ["Common line"]
+        }
     ]
 }
