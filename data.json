@@ -201,6 +201,18 @@
             "accept": 2,
             "ipv6": false,
             "type": ["Mainland optimization"]
+        },{
+            "id": "VIP Append-Nu",
+            "to": "Los Angeles",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "VIP Append-Xi",
+            "to": "Los Angeles",
+            "accept": 2,
+            "ipv6": false,
+            "type": ["Mainland optimization"]
         }
     ],
     "Hong Kong": [
