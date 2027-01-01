@@ -850,7 +850,8 @@
     "Switzerland": [
         {
             "id": "VIP 1",
-            "to": "Bern (IP at Stockholm)",
+            "to": "Bern",
+            "comment": "Although connected to Bern, the actual IP is Stockholm",
             "accept": 2,
             "ipv6": false,
             "cond": 5,
