@@ -630,56 +630,56 @@
             "cond": 5,
             "type": ["Common line"]
         },{
-            "id": "VIP Append-Alpha",
+            "id": "VIP Alpha",
             "to": "Tokyo",
             "accept": 2,
             "ipv6": false,
             "cond": 5,
             "type": ["Mobile device optimization"]
         },{
-            "id": "VIP Append-Beta",
+            "id": "VIP Beta",
             "to": "Osaka",
             "accept": 2,
             "ipv6": false,
             "cond": 5,
             "type": ["Mobile device optimization"]
         },{
-            "id": "VIP Append-Epsilon",
+            "id": "VIP Epsilon",
             "to": "Tokyo",
             "accept": 2,
             "ipv6": false,
             "cond": 5,
             "type": ["Mobile device optimization"]
         },{
-            "id": "VIP Append-Eta",
+            "id": "VIP Eta",
             "to": "Osaka",
             "accept": 2,
             "ipv6": false,
             "cond": 5,
             "type": ["Mobile device optimization"]
         },{
-            "id": "VIP Append-Tau",
+            "id": "VIP Tau",
             "to": "Tokyo",
             "accept": 2,
             "ipv6": false,
             "cond": 5,
             "type": ["Mobile & static device optimization"]
         },{
-            "id": "VIP Append-Upsilon",
+            "id": "VIP Upsilon",
             "to": "Tokyo",
             "accept": 2,
             "ipv6": false,
             "cond": 5,
             "type": ["Mainland optimization"]
         },{
-            "id": "VIP Append-Phi",
+            "id": "VIP Phi",
             "to": "Tokyo",
             "accept": 2,
             "ipv6": false,
             "cond": 5,
             "type": ["Mainland optimization"]
         },{
-            "id": "VIP Append-Omega",
+            "id": "VIP Omega",
             "to": "Tokyo",
             "accept": 2,
             "ipv6": false,
@@ -702,6 +702,34 @@
             "ipv6": false,
             "cond": 5,
             "type": ["Common line"]
+        },{
+            "id": "VIP Epsilon",
+            "to": "Singapore",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP Lambda",
+            "to": "Singapore",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP Nu",
+            "to": "Singapore",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "VIP Xi",
+            "to": "Singapore",
+            "accept": 2,
+            "ipv6": true,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
         }
     ],
     "UK": [
