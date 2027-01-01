@@ -69,7 +69,7 @@ const lineFault = (() =>
         const end = new Date(i[1]);
         if (
             (start.getTime() <= nowTime) &&
-            (end.getTime() <= nowTime)
+            (end.getTime() >= nowTime)
         )
         {
             // inFault = true;
@@ -143,15 +143,26 @@ window.addEventListener('load', () =>
                 
                 const place = j.to;
                 
-                sdiv.innerHTML = "<p>" + // Start
-                    `${flag===undefined ? "❓" : flag} ` + // Flag
-                    `${i}-${id} ` + // Name
-                    `<span class="${vip_style}">${vip}</span>   ` + // Vip
-                    `${ipv6} ` + // IPV?
-                    `<span class="${cond_style}">${cond_text()}</span>` + // Cond
-                    `&#10;` + // Br
-                    `<span class="info">${(place===null)?"<span class=\"red-info\">Locate</span>":place}/${line.replace(/&/g, "&amp;")}</span>` + // Info
-                    `</p>`; // End
+                if ((accept === 1) && lineFault)
+                {
+                    sdiv.innerHTML = "<p>" + // Start
+                        `${flag===undefined ? "❓" : flag} ` + // Flag
+                        `<span style="text-decoration: line-through;">${i}-${id}</span> ` + // Name
+                        `&#10;` + // Br
+                        `<span class="red-info">Free line failure, temporarily unavailable.</span>` + // Info
+                        `</p>`; // End  
+                } else
+                {
+                    sdiv.innerHTML = "<p>" + // Start
+                        `${flag===undefined ? "❓" : flag} ` + // Flag
+                        `${i}-${id} ` + // Name
+                        `<span class="${vip_style}">${vip}</span>   ` + // Vip
+                        `${ipv6} ` + // IPV?
+                        `<span class="${cond_style}">${cond_text()}</span>` + // Cond
+                        `&#10;` + // Br
+                        `<span class="info">${(place===null)?"<span class=\"red-info\">Locate</span>":place}/${line.replace(/&/g, "&amp;")}</span>` + // Info
+                        `</p>`; // End  
+                }
             }
             
             div2.appendChild(sdiv);
