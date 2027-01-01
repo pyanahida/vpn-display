@@ -732,6 +732,63 @@
             "type": ["Mobile device optimization"]
         }
     ],
+    "Taiwan": [
+        {
+            "id": "VIP 1",
+            "to": "Taipei",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        }
+    ],
+    "Malaysia": [
+        {
+            "id": "VIP 1",
+            "to": "Kuala Lumpur",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Residential IP", "Unlock streaming AI"]
+        },{
+            "id": "VIP 2",
+            "to": "Kuala Lumpur",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        }
+    ],
+    "South Korean": [
+        {
+            "id": "VIP 1",
+            "to": "Seoul",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        }
+    ],
+    "India": [
+        {
+            "id": "VIP 1",
+            "to": "Bengaluru",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        }
+    ],
+    "Indonesia": [
+        {
+            "id": "VIP 1",
+            "to": "Jakarta",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        }
+    ],
     "UK": [
         {
             "id": "Free 1",
