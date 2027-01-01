@@ -116,7 +116,7 @@ window.addEventListener('load', () =>
                     `${ipv6} ` + // IPV?
                     `<span class="${cond_style}">${cond_text()}</span>` + // Cond
                     `&#10;` + // Br
-                    `<span class="info">${(place===null)?"<span class=\"red-info\">Locate</span>":place}/${line}</span>` + // Info
+                    `<span class="info">${(place===null)?"<span class=\"red-info\">Locate</span>":place}/${line.replace(/&/g, "&amp;")}</span>` + // Info
                     `</p>`; // End
             }
             
