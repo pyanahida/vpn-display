@@ -47,8 +47,41 @@ const FLAGS = {
     France: "🇫🇷",
     Germany: "🇩🇪",
     Canada: "🇨🇦"
-}
+};
 
+// Fault Time
+const FAULT = [
+    ["2026-12-31T16:04:00Z", "2027-01-31T00:00:00Z"]
+];
+
+// Line fault
+const lineFault = (() =>
+{
+    // Get the current time
+    const now = new Date();
+    const nowTime = now.getTime()
+    
+    // Check whether it is within the fault interval
+    // let inFault = false;
+    for (const i of FAULT)
+    {
+        const start = new Date(i[0]);
+        const end = new Date(i[1]);
+        if (
+            (start.getTime() <= nowTime) &&
+            (end.getTime() <= nowTime)
+        )
+        {
+            // inFault = true;
+            return true;
+            // break;
+        }
+    }
+    // return inFault;
+    return false;
+})();
+
+// Render
 window.addEventListener('load', () =>
 {
     // Traverse every country
