@@ -831,6 +831,40 @@
             "ipv6": true,
             "cond": 5,
             "type": ["Common line"]
+        },{
+            "id": "VIP 1",
+            "to": "Paris",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Optimization line"]
+        },{
+            "id": "VIP 2",
+            "to": "Paris",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Optimization line"]
+        }
+    ],
+    "Switzerland": [
+        {
+            "id": "VIP 1",
+            "to": "Bern (IP at Stockholm)",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Optimization line"]
+        }
+    ],
+    "Italy": [
+        {
+            "id": "VIP 1",
+            "to": "Milan",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
         }
     ],
     "Germany": [
@@ -862,6 +896,13 @@
             "ipv6": false,
             "cond": 5,
             "type": ["Common line"]
+        },{
+            "id": "VIP 1",
+            "to": "Toronto",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Optimization line"]
         }
     ]
 }
