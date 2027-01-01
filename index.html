@@ -194,6 +194,12 @@ window.addEventListener('load', () =>
                 const cond_style = `cond${condition}`;
                 
                 const place = j.to;
+                const placeCmt = j.comment;
+                const spanAppend = (
+                    (placeCmt === undefined) ?
+                    "" :
+                    ` onclick="alert('${placeCmt}')"`
+                );
                 
                 if ((accept === 1) && lineFault)
                 {
@@ -205,14 +211,26 @@ window.addEventListener('load', () =>
                         `</p>`; // End  
                 } else
                 {
-                    sdiv.innerHTML = "<p>" + // Start
-                        `${flag===undefined ? "❓" : flag} ` + // Flag
-                        `${i}-${id} ` + // Name
-                        `<span class="${vip_style}">${vip}</span>   ` + // Vip
-                        `${ipv6} ` + // IPV?
-                        `<span class="${cond_style}">${cond_text()}</span>` + // Cond
-                        `&#10;` + // Br
-                        `<span class="info">${(place===null)?"<span class=\"red-info\">Locate</span>":place}/${line.replace(/&/g, "&amp;")}</span>` + // Info
+                    sdiv.innerHTML =
+                        "<p>" + // Start
+                            `${flag===undefined ? "❓" : flag} ` + // Flag
+                            `${i}-${id} ` + // Name
+                            `<span class="${vip_style}">${vip}</span>   ` + // Vip
+                            `${ipv6} ` + // IPV?
+                            `<span class="${cond_style}">${cond_text()}</span>` + // Cond
+                            `&#10;` + // Br
+                            // Info
+                            (
+                            `<span class="info">` +
+                            (
+                                `<span${spanAppend}>` +
+                                `${(place===null)?"<span class=\"red-info\">Locate</span>":place}` +
+                                `</span>`
+                            ) +
+                            "/" +
+                            `${line.replace(/&/g, "&amp;")}` +
+                            `</span>`
+                            ) +
                         `</p>`; // End  
                 }
             }
