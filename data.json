@@ -789,6 +789,16 @@
             "type": ["Mobile device optimization"]
         }
     ],
+    "Thailand": [
+        {
+            "id": "VIP 1",
+            "to": "Bangkok",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        }
+    ],
     "UK": [
         {
             "id": "Free 1",
@@ -797,6 +807,20 @@
             "ipv6": false,
             "cond": 5,
             "type": ["Common line"]
+        },{
+            "id": "VIP 1",
+            "to": "London",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization", "Fixed device optimization"]
+        },{
+            "id": "VIP 2",
+            "to": "London",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Optimization line"]
         }
     ],
     "France": [
