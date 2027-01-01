@@ -905,5 +905,21 @@
             "cond": 5,
             "type": ["Optimization line"]
         }
+    ],
+    "Brazil": [
+        {
+            "id": "VIP 1",
+            "abandoned": true
+        },{
+            "id": "VIP 2",
+            "abandoned": true
+        },{
+            "id": "VIP 3",
+            "to": "São Paulo",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mainland line"]
+        }
     ]
 }
