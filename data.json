@@ -246,6 +246,55 @@
             "ipv6": false,
             "cond": 5,
             "type": ["Mainland optimization"]
+        },{
+            "id": "SVIP 1",
+            "to": null,
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["No AD at YouTuBe"]
+        },{
+            "id": "SVIP 2",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 3",
+            "to": null,
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["No AD at YouTube"]
+        },{
+            "id": "SVIP 4",
+            "to": "San Jose",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 5",
+            "to": "San Jose",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices otimization"]
+        },{
+            "id": "SVIP 6",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 7",
+            "to": "Seattle",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization", "Simulated residential IP"]
         }
     ],
     "Hong Kong": [
