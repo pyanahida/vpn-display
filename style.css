@@ -14,8 +14,13 @@ div.total {
     margin-left: 10px;
 }
 
+div.overflow {
+    overflow-x: auto;
+    width: max-content;
+}
+
 div.sub {
-    width: auto;
+    width: 100%;
     height: 56px;
     
     border: none;
