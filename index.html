@@ -58,9 +58,11 @@
 <p>Unit: Dollars ($)</p>
 
 <h1>Announcement</h1>
-<p>Lines labeled IPv6 can actually use IPv4; they will only connect as IPv6 if you select to "use IPv6" in the settings.</p>
-<p>However, if your <span class="red-info">device uses a Mac system</span>, <span class="red-info">do not</span> select to "use IPv6" function. Because after enabling it, you will not be able to use lines that do not support IPv6, and <span class="red-info">other types of devices do not have this problem</span> for the time being.</p>
-<p>Some nodes display relatively long width, and you can swipe left or right to view the full text.</p>
+<div id="ann">
+    <p>Lines labeled IPv6 can actually use IPv4; they will only connect as IPv6 if you select to "use IPv6" in the settings.</p>
+    <p>However, if your <span class="red-info">device uses a Mac system</span>, <span class="red-info">do not</span> select to "use IPv6" function. Because after enabling it, you will not be able to use lines that do not support IPv6, and <span class="red-info">other types of devices do not have this problem</span> for the time being.</p>
+    <p>Some nodes display relatively long width, and you can swipe left or right to view the full text.</p>
+</div>
 
 <hr>
 <footer>The content on this page is fictional | Don't take it seriously | 2027</footer>
@@ -69,6 +71,7 @@ import data from './data.json' with { type: 'json' };
 
 // DOM
 const LINES = document.getElementById("lines");
+const ANN = document.getElementById("ann");
 
 // Flag
 const FLAGS = {
@@ -127,6 +130,12 @@ const lineFault = (() =>
 // Render
 window.addEventListener('load', () =>
 {
+    // Free line fault
+    if (lineFault)
+    {
+        ANN.innerHTML += "<p>Hello, the free line fault engineer is currently investigating. The specific recovery time is unknown. If you are in urgent need, you can purchase a membership first.</p>";
+    }
+    
     // Traverse every country
     for (const i of Object.keys(data))
     {
