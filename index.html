@@ -141,14 +141,19 @@ if (getData !== null)
 
 main(userData);
 
+window.addEventListener('load', () => {
+    const id = setInterval(() => {
+        localStorage.setItem('userData',JSON.toString(userData));
+        console.log('gfrhfihcihgigfugujigffug\u0155fudrdugc');
+    }, 5_000);
+});
+
 window.switchPage = switchPage;
 </script>
 </body>
 </html>
 
 <!--
-https://github.com/pyanahida/vpn-display/commit/e829db3ca07a956beb7c66fc13fa188267c11eee
-https://github.com/pyanahida/vpn-display/blob/main/funcs.js
-https://github.com/pyanahida/vpn-display/commit/5743cb9e10f146ab2ac88af143f9008b8d56ef34
-https://github.com/pyanahida/vpn-display/commit/d4b11462a383215bc1128b55c57a19c6d48dfe7d
+https://github.com/pyanahida/vpn-display/commit/b940f644a06ed9fea8ad1e8f7521fae492e0dbe6
+https://github.com/pyanahida/vpn-display/commit/b940f644a06ed9fea8ad1e8f7521fae492e0dbe6
 -->
