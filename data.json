@@ -93,7 +93,7 @@
             "accept": 2,
             "ipv6": false,
             "cond": 5,
-            "type": ["No AD at YouTuBe"]
+            "type": ["No AD at YouTube"]
         },{
             "id": "VIP 3",
             "abandoned": true
@@ -252,7 +252,7 @@
             "accept": 3,
             "ipv6": false,
             "cond": 5,
-            "type": ["No AD at YouTuBe"]
+            "type": ["No AD at YouTube"]
         },{
             "id": "SVIP 2",
             "to": "Los Angeles",
@@ -266,7 +266,7 @@
             "accept": 3,
             "ipv6": false,
             "cond": 5,
-            "type": ["No AD at YouTuBe"]
+            "type": ["No AD at YouTube"]
         },{
             "id": "SVIP 4",
             "to": "San Jose",
@@ -301,7 +301,7 @@
             "accept": 3,
             "ipv6": false,
             "cond": 5,
-            "type": ["All devices optimization", "No AD at YouTuBe"]
+            "type": ["All devices optimization", "No AD at YouTube"]
         },{
             "id": "SVIP 9",
             "to": "Chicago",
@@ -381,7 +381,7 @@
             "accept": 2,
             "ipv6": false,
             "cond": 5,
-            "type": ["Mobile device optimization", "No AD at YouTuBe"]
+            "type": ["Mobile device optimization", "No AD at YouTube"]
         },{
             "id": "VIP Append-Eta",
             "to": "Hong Kong",
@@ -430,7 +430,7 @@
             "accept": 2,
             "ipv6": false,
             "cond": 5,
-            "type": ["No AD at YouTuBe"]
+            "type": ["No AD at YouTube"]
         },{
             "id": "VIP Append-Tau",
             "to": "Hong Kong",
