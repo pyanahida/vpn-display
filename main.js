@@ -11,6 +11,7 @@ const NOUNS_UL = document.getElementById("nouns_ul");
 const SWITCH_DISPLAY_NOUNS_UL = document.getElementById("switch_display_nouns_ul");
 const NOUNS_FOLD_HINT = document.getElementById("nouns_fold_hint");
 const COST_TABLE = document.getElementById("cost_table");
+const POINT_TABLE = document.getElementById("point_table");
 
 export function main()
 {
@@ -195,6 +196,13 @@ window.addEventListener('load', () =>
              price = parseFloat(price);
              price *= 1000;
              price = price.toFixed(2);
+             td.textContent = price;
+        });
+        POINT_TABLE.querySelectorAll('td').forEach(td =>
+        {
+             let price = td.textContent;
+             price = parseInt(price, 10);
+             price *= 100;
              td.textContent = price;
         });
     }
