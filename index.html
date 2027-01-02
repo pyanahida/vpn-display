@@ -11,10 +11,10 @@
 <div id="lines">
 
 </div>
-<h1>Explanation of Proper Nouns<span id="nun_fold"></span></h1>
-<ul id="nun">
+<h1>Explanation of Proper Nouns<span id="nouns_fold_hint"></span></h1>
+<ul id="nouns_ul">
 </ul>
-<button class="btn" id="display_nun">Hide list</button>
+<button class="btn" id="switch_display_nouns_ul">Hide list</button>
 
 <h1>Cost</h1>
 <div class="cost">
@@ -76,9 +76,9 @@ import nouns from './nouns.json' with { type: 'json' };
 // DOM
 const LINES = document.getElementById("lines");
 const ANN = document.getElementById("ann");
-const NUN = document.getElementById("nun");
-const NUN_DIS = document.getElementById("display_nun");
-const NUN_FOLD = document.getElementById("nun_fold");
+const NOUNS_UL = document.getElementById("nouns_ul");
+const SWITCH_DISPLAY_NOUNS_UL = document.getElementById("switch_display_nouns_ul");
+const NOUNS_FOLD_HINT = document.getElementById("nouns_fold_hint");
 
 // Lets
 let displayNun = true;
@@ -249,16 +249,16 @@ window.addEventListener('load', () =>
             "</li>"
         );
     }
-    NUN.innerHTML = appendText.join("\n");
+    NOUNS_UL.innerHTML = appendText.join("\n");
 });
 
 // Onclick
-NUN_DIS.addEventListener("click", () =>
+SWITCH_DISPLAY_NOUNS_UL.addEventListener("click", () =>
 {
     displayNun = !displayNun;
-    NUN.hidden = !displayNun;
-    NUN_FOLD.textContent = displayNun ? "" : " (folded)";
-    NUN_DIS.textContent = displayNun ? "Hide list" : "Display list";
+    NOUNS_UL.hidden = !displayNun;
+    NOUNS_FOLD_HINT.textContent = displayNun ? "" : " (folded)";
+    SWITCH_DISPLAY_NOUNS_UL.textContent = displayNun ? "Hide list" : "Display list";
 });
 </script>
 </body>
