@@ -25,6 +25,11 @@ export const FAULT = [
     ["2026-12-31T16:04:00Z", null]
 ];
 
+// All Pages
+export const PAGES = [
+    "home"
+];
+
 // Fault Announcement
 export const faultAnnouncementText = "Hello, the free line fault engineer is currently investigating. The specific recovery time is unknown. If you are in urgent need, you can purchase a membership first.";
 
