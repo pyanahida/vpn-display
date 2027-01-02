@@ -1,4 +1,5 @@
 {
+    "All devices highspeed optimization": "On the basis of optimizing all devices, the data transmission speed has also been improved.",
     "All devices optimization": "Optimization for all devices such as computers.",
     "Common line": "A standard line, of average quality, not frequently maintained, and on average, it's only used for less than a week a year.",
     "Direct connection": "No transfers, direct to destination.",
@@ -18,4 +19,4 @@
     "Residential IP": "Public IP addresses assigned by telecom operators to regular home users for daily internet access.",
     "Simulated residential IP": "It is not connected to a residential IP, but its behavior in all aspects is no different from that of \"Residential IP\" lines.",
     "Unlock streaming AI": "Unlimited use of our company's streaming AI when you are connecting an VPN."
-}
+}Filled in the new noun for US SVIP-25
