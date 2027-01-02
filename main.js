@@ -14,7 +14,7 @@ const NOUNS_FOLD_HINT = document.getElementById("nouns_fold_hint");
 const COST_TABLE = document.getElementById("cost_table");
 const POINT_TABLE = document.getElementById("point_table");
 
-export function main(db)
+export function mainOneTime()
 {
 
 // Lets
@@ -46,15 +46,6 @@ const lineFault = (() =>
     // return inFault;
     return false;
 })();
-
-// April Fools' Day
-const fool = (
-    db.seeFoolJoke 
-    ? 
-    new Date().getMonth() === 3 && new Date().getDate() === 1 
-    : 
-    false
-);
 
 // Render
 window.addEventListener('load', () =>
@@ -194,26 +185,6 @@ window.addEventListener('load', () =>
     }
     NOUNS_UL.innerHTML = appendText.join("\n");
     
-    // The second April Fools' Day prank. All prices have skyrocketed:
-    if (fool)
-    {
-        COST_TABLE.querySelectorAll('td').forEach(td =>
-        {
-             let price = td.textContent;
-             price = parseFloat(price);
-             price *= 1000;
-             price = price.toFixed(2);
-             td.textContent = price;
-        });
-        POINT_TABLE.querySelectorAll('td').forEach(td =>
-        {
-             let price = td.textContent;
-             price = parseInt(price, 10);
-             price *= 100;
-             td.textContent = price;
-        });
-    }
-    
     // Only the homepage is displayed on first load.
     switchPage("home");
 });
@@ -226,5 +197,38 @@ SWITCH_DISPLAY_NOUNS_UL.addEventListener("click", () =>
     NOUNS_FOLD_HINT.textContent = displayNun ? "" : " (folded)";
     SWITCH_DISPLAY_NOUNS_UL.textContent = displayNun ? "Hide list" : "Display list";
 });
+
+}
+
+export function mainWhile(db) {
+
+// April Fools' Day
+const fool = (
+    db.seeFoolJoke 
+    ? 
+    new Date().getMonth() === 3 && new Date().getDate() === 1 
+    : 
+    false
+);
+
+// The second April Fools' Day prank. All prices have skyrocketed:
+if (fool)
+{
+    COST_TABLE.querySelectorAll('td').forEach(td =>
+    {
+         let price = td.textContent;
+         price = parseFloat(price);
+         price *= 1000;
+         price = price.toFixed(2);
+         td.textContent = price;
+    });
+    POINT_TABLE.querySelectorAll('td').forEach(td =>
+    {
+         let price = td.textContent;
+         price = parseInt(price, 10);
+         price *= 100;
+         td.textContent = price;
+    });
+}
 
 }
