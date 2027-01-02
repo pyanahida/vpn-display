@@ -8,8 +8,10 @@
 </head>
 <body>
 <div class="top-bar">
-    <p><span onclick="">Home</span></p>
+    <p><span onclick="switchPage('home')">Home</span></p>
 </div>
+
+<div id="page-home">
 <h1>Nodes</h1>
 <div id="lines">
 
@@ -106,9 +108,14 @@
 
 <hr>
 <footer>The content on this page is fictional | Don't take it seriously | 2027</footer>
+</div>
 <script type="module">
 import { main } from './main.js';
+import { switchPage } from './funcs.js';
+
 main();
+
+window.switchPage = switchPage;
 </script>
 </body>
 </html>
