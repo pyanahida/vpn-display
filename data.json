@@ -552,6 +552,55 @@
             "ipv6": false,
             "cond": 5,
             "type": ["Mobile device optimization"]
+        },{
+            "id": "SVIP 1",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mobile device optimization"]
+        },{
+            "id": "SVIP 2",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Other device optimization"]
+        },{
+            "id": "SVIP 3",
+            "to": null,
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Other device optimization", "No AD at YouTobe"]
+        },{
+            "id": "SVIP 4",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Other device optimization"]
+        },{
+            "id": "SVIP 5",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "SVIP 6",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "SVIP 7",
+            "to": "Hong Kong",
+            "accept": 2,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Residential IP", "Unlock streaming AI"]
         }
     ],
     "China": [
