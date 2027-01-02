@@ -46,13 +46,6 @@ const lineFault = (() =>
 
 // April Fools' Day
 const fool = new Date().getMonth() === 3 && new Date().getDate() === 1;
-const This_code_has_been_abandoned = `const fool = (() =>
-{
-    // Get the current time
-    const now = new Date();
-    
-    return 
-})();`; // I will delete it in the next commit
 
 // Render
 window.addEventListener('load', () =>
@@ -88,7 +81,7 @@ window.addEventListener('load', () =>
             
             // Infos
             const id = j.id;
-            const abandoned = fool ? true : j.abandoned;
+            const abandoned = fool ? true : j.abandoned;  // First April Fools' Day prank: All nodes will be completely broken on April Fools' Day.
             const flag = FLAGS[i.replace(/ /g, "_")];
             
             if (abandoned)
@@ -191,6 +184,19 @@ window.addEventListener('load', () =>
         );
     }
     NOUNS_UL.innerHTML = appendText.join("\n");
+    
+    // The second April Fools' Day prank. All prices have skyrocketed:
+    if (fool)
+    {
+        document.querySelectorAll('td').forEach(td =>
+        {
+             let price = td.textContent;
+             price = parseFloat(price);
+             price *= 1000;
+             price = price.toFixed(2);
+             td.textContent = price;
+        });
+    }
 });
 
 // Onclick
