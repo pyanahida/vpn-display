@@ -25,7 +25,11 @@ export const FAULT = [
     ["2026-12-31T16:04:00Z", null]
 ];
 
+// Fault Announcement
+export const falutAnnouncementText = "Hello, the free line fault engineer is currently investigating. The specific recovery time is unknown. If you are in urgent need, you can purchase a membership first.";
+
 // Fault Help
+
 /*export */const falutHelp = `免费线路无法连接
 
 目前免费线路出现故障，恢复时间暂时不明，工程师正在排查中。
@@ -48,10 +52,12 @@ export const falutHelpEn = `Free lines cannot connect
 
 Our free lines are currently down. The recovery time is not known yet, and our engineers are looking into it.
 
+------------
 Possible reasons
 
 All free lines are plain direct connections with no relay or routing optimization. Relayed lines cost too much for us to provide for free. If your ISP applies strict restrictions, you may have trouble connecting.
 
+------------
 Things you can try
 
 1. Switch carriers: if you are on China Mobile, try China Unicom or China Telecom, or home broadband instead.
@@ -59,5 +65,4 @@ Things you can try
 3. Upgrade your plan: if you need access right away, go to the purchase page to upgrade to VIP or SVIP, then pick a line labeled Mobile Optimized, Unicom Optimized, Telecom Optimized, or Tri-Network Optimized. That will usually work.
 
 ------------
-
 If none of the above helps, we recommend upgrading to a paid membership for a more stable connection.`
