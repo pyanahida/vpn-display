@@ -14,7 +14,7 @@ const NOUNS_FOLD_HINT = document.getElementById("nouns_fold_hint");
 const COST_TABLE = document.getElementById("cost_table");
 const POINT_TABLE = document.getElementById("point_table");
 
-export function main()
+export function main(db)
 {
 
 // Lets
@@ -48,7 +48,13 @@ const lineFault = (() =>
 })();
 
 // April Fools' Day
-const fool = new Date().getMonth() === 3 && new Date().getDate() === 1;
+const fool = (
+    db.seeFoolJoke 
+    ? 
+    new Date().getMonth() === 3 && new Date().getDate() === 1 
+    : 
+    false
+);
 
 // Render
 window.addEventListener('load', () =>
