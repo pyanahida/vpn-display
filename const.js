@@ -26,11 +26,11 @@ export const FAULT = [
 ];
 
 // Fault Announcement
-export const falutAnnouncementText = "Hello, the free line fault engineer is currently investigating. The specific recovery time is unknown. If you are in urgent need, you can purchase a membership first.";
+export const faultAnnouncementText = "Hello, the free line fault engineer is currently investigating. The specific recovery time is unknown. If you are in urgent need, you can purchase a membership first.";
 
 // Fault Help
 
-/*export */const falutHelp = `免费线路无法连接
+/*export */const faultHelp = `免费线路无法连接
 
 目前免费线路出现故障，恢复时间暂时不明，工程师正在排查中。
 
@@ -48,7 +48,7 @@ export const falutAnnouncementText = "Hello, the free line fault engineer is cur
 
 如果以上方法都无效，建议直接升级会员以获得更稳定的连接体验。`;
 
-export const falutHelpEn = `Free lines cannot connect
+export const faultHelpEn = `Free lines cannot connect
 
 Our free lines are currently down. The recovery time is not known yet, and our engineers are looking into it.
 
