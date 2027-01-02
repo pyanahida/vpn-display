@@ -11,9 +11,10 @@
 <div id="lines">
 
 </div>
-<h1>Explanation of Proper Nouns</h1>
+<h1>Explanation of Proper Nouns<span id="nun_fold"></span></h1>
 <ul id="nun">
 </ul>
+<button class="btn" id="display_nun">Hide list</button>
 
 <h1>Cost</h1>
 <table>
@@ -63,6 +64,11 @@ import nouns from './nouns.json' with { type: 'json' };
 const LINES = document.getElementById("lines");
 const ANN = document.getElementById("ann");
 const NUN = document.getElementById("nun");
+const NUN_DIS = document.getElementById("display_nun");
+const NUN_FOLD = document.getElementById("nun_fold");
+
+// Lets
+let displayNun = true;
 
 // Flag
 const FLAGS = {
@@ -252,6 +258,15 @@ window.addEventListener('load', () =>
         );
     }
     NUN.innerHTML = appendText.join("\n");
+});
+
+// Onclick
+NUN_DIS.addEventListener("click", () =>
+{
+    displayNun = !displayNun;
+    NUN.hidden = !displayNun;
+    NUN_FOLD.textContent = displayNun ? "" : " (folded)";
+    NUN_DIS.textContent = displayNun ? "Hide list" : "Display list";
 });
 </script>
 </body>
