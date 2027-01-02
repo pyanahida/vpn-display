@@ -1,6 +1,12 @@
+:root {
+    --top-bar-height: 44px;
+}
+
 body {
     color: #000;
     background-color: #FFF;
+    
+    padding-top: var(--top-bar-height);
 }
 
 div.total {
@@ -126,4 +132,18 @@ table.cost tr {
 }
 tr.del td {
     text-decoration: line-through;
+}
+
+div.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--top-bar-height);
+    background: #000;
+    color: #fff;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
 }
