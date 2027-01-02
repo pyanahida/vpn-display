@@ -309,6 +309,113 @@
             "ipv6": false,
             "cond": 5,
             "type": ["Double ISPs", "Simulated residential IP"]
+        },{
+            "id": "SVIP 10",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 11",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 12",
+            "abandoned": true
+        },{
+            "id": "SVIP 13",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 14",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 15",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 16",
+            "to": "Silicon Valley",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Mainland optimization"]
+        },{
+            "id": "SVIP 17",
+            "to": "New York",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 18",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 19",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
+        },{
+            "id": "SVIP 20",
+            "to": null,
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["No AD at YouTube"]
+        },{
+            "id": "SVIP 21",
+            "abandoned": true
+        },{
+            "id": "SVIP 22",
+            "to": "Seattle",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Simulated residential IP"]
+        },{
+            "id": "SVIP 23",
+            "to": "Seattle",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Simulated residential IP"]
+        },{
+            "id": "SVIP 24",
+            "abandoned": true
+        },{
+            "id": "SVIP 25",
+            "to": "Chicago",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices highspeed optimization", "Simulated residential IP"]
+        },{
+            "id": "SVIP 26",
+            "to": "Los Angeles",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization"]
         }
     ],
     "Hong Kong": [
