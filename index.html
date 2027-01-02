@@ -12,7 +12,7 @@
 
 </div>
 <h1>Explanation of Proper Nouns</h1>
-<ul id="nouns">
+<ul id="nun">
 </ul>
 
 <h1>Cost</h1>
@@ -62,6 +62,7 @@ import nouns from './nouns.json' with { type: 'json' };
 // DOM
 const LINES = document.getElementById("lines");
 const ANN = document.getElementById("ann");
+const NUN = document.getElementById("nun");
 
 // Flag
 const FLAGS = {
@@ -238,6 +239,19 @@ window.addEventListener('load', () =>
         LINES.appendChild(div);
         LINES.appendChild(div2);
     }
+    
+    // Explanation of dynamically adding line
+    let appendText = [];
+    for (const key of Object.keys(nouns))
+    {
+        const val = nouns[key];
+        appendText.push(
+            "<li>" +
+            `${key}: ${val}` +
+            "</li>"
+        );
+    }
+    NUN.innerHTML = appendText.join("\n");
 });
 </script>
 </body>
