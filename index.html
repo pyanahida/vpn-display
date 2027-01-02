@@ -120,9 +120,12 @@
 import { main } from './main.js';
 import { switchPage } from './funcs.js';
 
+/*
 let userData = {
     seeFoolJoke: true
 };
+*/
+/*
 const getData = localStorage.getItem('userData');
 if (getData !== null)
 {
@@ -131,22 +134,25 @@ if (getData !== null)
     the key-value pairs in the data may increase, 
     which may result in the number in the cache being less than the actual number, 
     so we must traverse to obtain them.
-    */
+    * /
     const parsedData = JSON.parse(getData);
     for (const i of Object.keys(parsedData))
     {
         userData[i] = parsedData[i];
     }
 }
+*/
 
-main(userData);
+main();
 
+/*
 window.addEventListener('load', () => {
     const id = setInterval(() => {
         localStorage.setItem('userData',JSON.toString(userData));
         console.log('gfrhfihcihgigfugujigffug\u0155fudrdugc');
     }, 5_000);
 });
+*/
 
 window.switchPage = switchPage;
 </script>
