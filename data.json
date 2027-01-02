@@ -280,7 +280,7 @@
             "accept": 3,
             "ipv6": false,
             "cond": 5,
-            "type": ["All devices otimization"]
+            "type": ["All devices optimization"]
         },{
             "id": "SVIP 6",
             "to": "Los Angeles",
