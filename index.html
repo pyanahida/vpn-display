@@ -84,7 +84,7 @@ const NOUNS_FOLD_HINT = document.getElementById("nouns_fold_hint");
 let displayNun = true;
 
 // Constants
-import { FLAGS, FAULT, falutAnnouncementText, falutHelpEn } from './const.js';
+import { FLAGS, FAULT, faultAnnouncementText, faultHelpEn } from './const.js';
 
 // Line fault
 const lineFault = (() =>
@@ -120,8 +120,8 @@ window.addEventListener('load', () =>
     if (lineFault)
     {
         const p = document.createElement("p");
-        p.textContent = falutAnnouncementText;
-        p.addEventListener("click", () => {alert(falutHelpEn.replace(/\n\n/g, "\n"));})
+        p.textContent = faultAnnouncementText;
+        p.addEventListener("click", () => {alert(faultHelpEn.replace(/\n\n/g, "\n"));})
         ANN.appendChild(p);
     }
     
