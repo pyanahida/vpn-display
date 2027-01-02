@@ -44,6 +44,16 @@ const lineFault = (() =>
     return false;
 })();
 
+// April Fools' Day
+const fool = new Date().getMonth() === 3 && new Date().getDate() === 1;
+const This_code_has_been_abandoned = `const fool = (() =>
+{
+    // Get the current time
+    const now = new Date();
+    
+    return 
+})();`; // I will delete it in the next commit
+
 // Render
 window.addEventListener('load', () =>
 {
@@ -78,7 +88,7 @@ window.addEventListener('load', () =>
             
             // Infos
             const id = j.id;
-            const abandoned = j.abandoned;
+            const abandoned = fool ? true : j.abandoned;
             const flag = FLAGS[i.replace(/ /g, "_")];
             
             if (abandoned)
