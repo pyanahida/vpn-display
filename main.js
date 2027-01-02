@@ -3,6 +3,7 @@ import nouns from './nouns.json' with { type: 'json' };
 
 // Constants
 import { FLAGS, FAULT, faultAnnouncementText, faultHelpEn } from './const.js';
+import { switchPage } from './funcs.js';
 
 // DOM
 const LINES = document.getElementById("lines");
@@ -206,6 +207,9 @@ window.addEventListener('load', () =>
              td.textContent = price;
         });
     }
+    
+    // Only the homepage is displayed on first load.
+    switchPage("home");
 });
 
 // Onclick
