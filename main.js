@@ -10,6 +10,7 @@ const ANN = document.getElementById("ann");
 const NOUNS_UL = document.getElementById("nouns_ul");
 const SWITCH_DISPLAY_NOUNS_UL = document.getElementById("switch_display_nouns_ul");
 const NOUNS_FOLD_HINT = document.getElementById("nouns_fold_hint");
+const COST_TABLE = document.getElementById("cost_table");
 
 export function main()
 {
@@ -188,7 +189,7 @@ window.addEventListener('load', () =>
     // The second April Fools' Day prank. All prices have skyrocketed:
     if (fool)
     {
-        document.querySelectorAll('td').forEach(td =>
+        COST_TABLE.querySelectorAll('td').forEach(td =>
         {
              let price = td.textContent;
              price = parseFloat(price);
