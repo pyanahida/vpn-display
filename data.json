@@ -295,6 +295,20 @@
             "ipv6": false,
             "cond": 5,
             "type": ["All devices optimization", "Simulated residential IP"]
+        },{
+            "id": "SVIP 8",
+            "to": null,
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["All devices optimization", "No AD at YouTuBe"]
+        },{
+            "id": "SVIP 9",
+            "to": "Chicago",
+            "accept": 3,
+            "ipv6": false,
+            "cond": 5,
+            "type": ["Double ISP", "Simulated residential IP"]
         }
     ],
     "Hong Kong": [
