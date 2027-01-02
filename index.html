@@ -60,7 +60,10 @@
 <h1>Announcement</h1>
 <div id="ann">
     <p>Lines labeled IPv6 can actually use IPv4; they will only connect as IPv6 if you select to "use IPv6" in the settings.</p>
-    <p>However, if your <span class="red-info">device uses a Mac system</span>, <span class="red-info">do not</span> select to "use IPv6" function. Because after enabling it, you will not be able to use lines that do not support IPv6, and <span class="red-info">other types of devices do not have this problem</span> for the time being.</p>
+    <p>However, if your <span class="red-info">device uses a Mac system</span>,
+    <span class="red-info">do not</span> select to "use IPv6" function.
+    Because after enabling it, you will not be able to use lines that do not support IPv6,
+    and <span class="red-info">other types of devices do not have this problem</span> for the time being.</p>
     <p>Some nodes display relatively long width, and you can swipe left or right to view the full text.</p>
 </div>
 
@@ -80,32 +83,8 @@ const NUN_FOLD = document.getElementById("nun_fold");
 // Lets
 let displayNun = true;
 
-// Flag
-const FLAGS = {
-    US:             "🇺🇸",
-    Hong_Kong:      "🇭🇰",
-    China:          "🇨🇳",
-    Japan:          "🇯🇵",
-    Singapore:      "🇸🇬",
-    Taiwan:         "🇹🇼",
-    Malaysia:       "🇲🇾",
-    South_Korea:    "🇰🇷",
-    India:          "🇮🇳",
-    Indonesia:      "🇮🇩",
-    Thailand:       "🇹🇭",
-    UK:             "🇬🇧",
-    France:         "🇫🇷",
-    Germany:        "🇩🇪",
-    Switzerland:    "🇨🇭",
-    Italy:          "🇮🇹",
-    Canada:         "🇨🇦",
-    Brazil:         "🇧🇷"
-};
-
-// Fault Time
-const FAULT = [
-    ["2026-12-31T16:04:00Z", null]
-];
+// Constants
+import { FLAGS, FAULT, falutHelpEn } from './const.js';
 
 // Line fault
 const lineFault = (() =>
@@ -140,7 +119,10 @@ window.addEventListener('load', () =>
     // Free line fault
     if (lineFault)
     {
-        ANN.innerHTML += "<p>Hello, the free line fault engineer is currently investigating. The specific recovery time is unknown. If you are in urgent need, you can purchase a membership first.</p>";
+        const p = document.createElement("p");
+        p.textContent = "Hello, the free line fault engineer is currently investigating. The specific recovery time is unknown. If you are in urgent need, you can purchase a membership first.";
+        p.addEventListener("click", () => {alert(falutHelpEn);})
+        ANN.appendChild(p);
     }
     
     // Traverse every country
