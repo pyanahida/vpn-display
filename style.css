@@ -53,9 +53,11 @@ span.vip {
 span.svip {
     font-style: italic;
     
-    background: linear-gradient(120deg, #C1B, #EA1, #DD2, #2D5);
+    /*background: linear-gradient(120deg, #C1B, #EA1, #DD2, #2D5);
     -webkit-background-clip: text;
-    background-clip: text;
+    background-clip: text;*/
+    color: #EA9;
+    -webkit-text-stroke: 1px #EAA;
 }
 
 span.red-info {
@@ -88,4 +90,40 @@ footer {
 
 h1 {
     margin-left: 10px;
+}
+
+button.btn {
+    width: 100%;
+    height: 40px;
+    
+    font-size: 16px;
+    
+    border: 1px solid #000;
+    border-radius: 2px;
+    
+    color: #000;
+    background-color: #FFF;
+}
+
+div.cost {
+    overflow-x: auto;
+}
+
+table.cost {
+    -webkit-overflow-scrolling: touch;
+    width: max-content;
+    border-collapse: collapse;
+    text-align: left;
+}
+table.cost td, table.cost th {
+    white-space: nowrap;
+    
+    border: 1px solid #000;
+    text-align: left;
+}
+table.cost tr {
+    text-align: left;
+}
+tr.del td {
+    text-decoration: line-through;
 }
