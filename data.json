@@ -308,7 +308,7 @@
             "accept": 3,
             "ipv6": false,
             "cond": 5,
-            "type": ["Double ISP", "Simulated residential IP"]
+            "type": ["Double ISPs", "Simulated residential IP"]
         }
     ],
     "Hong Kong": [
