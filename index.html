@@ -84,7 +84,7 @@ const NUN_FOLD = document.getElementById("nun_fold");
 let displayNun = true;
 
 // Constants
-import { FLAGS, FAULT, falutHelpEn } from './const.js';
+import { FLAGS, FAULT, falutAnnouncementText, falutHelpEn } from './const.js';
 
 // Line fault
 const lineFault = (() =>
@@ -120,8 +120,8 @@ window.addEventListener('load', () =>
     if (lineFault)
     {
         const p = document.createElement("p");
-        p.textContent = "Hello, the free line fault engineer is currently investigating. The specific recovery time is unknown. If you are in urgent need, you can purchase a membership first.";
-        p.addEventListener("click", () => {alert(falutHelpEn);})
+        p.textContent = falutAnnouncementText;
+        p.addEventListener("click", () => {alert(falutHelpEn.replace(/\n\n/g, "\n"));})
         ANN.appendChild(p);
     }
     
