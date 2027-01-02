@@ -266,7 +266,7 @@
             "accept": 3,
             "ipv6": false,
             "cond": 5,
-            "type": ["No AD at YouTube"]
+            "type": ["No AD at YouTuBe"]
         },{
             "id": "SVIP 4",
             "to": "San Jose",
@@ -381,7 +381,7 @@
             "accept": 2,
             "ipv6": false,
             "cond": 5,
-            "type": ["Mobile device optimization", "No AD at YouTube"]
+            "type": ["Mobile device optimization", "No AD at YouTuBe"]
         },{
             "id": "VIP Append-Eta",
             "to": "Hong Kong",
