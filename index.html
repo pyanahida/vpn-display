@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -130,6 +129,9 @@ let userData = {
 };
 
 const getData = localStorage.getItem('userData');
+
+// Original
+/*
 if (getData !== null)
 {
     /*
@@ -137,13 +139,42 @@ if (getData !== null)
     the key-value pairs in the data may increase, 
     which may result in the number in the cache being less than the actual number, 
     so we must traverse to obtain them.
-    */
+    * /
     const parsedData = JSON.parse(getData);
-    for (const i of Object.keys(parsedData))
+    try
     {
-        userData[i] = parsedData[i];
+        for (const i of Object.keys(parsedData))
+        {
+            userData[i] = parsedData[i];
+        }
     }
 }
+*/
+
+// AI-genetated
+if (getData !== null)
+{
+    try
+    {
+        const parsedData = JSON.parse(getData);
+        if (parsedData !== null && typeof parsedData === 'object')
+        {
+            for (const i of Object.keys(parsedData))
+            {
+                userData[i] = parsedData[i];
+            }
+        }
+        else
+        {
+            localStorage.removeItem('userData');
+        }
+    }
+    catch (e)
+    {
+        localStorage.removeItem('userData');
+    }
+}
+// Can't understand
 
 main();
 
@@ -152,7 +183,7 @@ window.addEventListener('load', () => {
         localStorage.setItem('userData',JSON.stringify(userData));
         console.log('gfrhfihcihgigfugujigffug\u0155fudrdugc');
     }, 5_000);
-}); 
+});
 
 window.switchPage = switchPage;
 </script>
